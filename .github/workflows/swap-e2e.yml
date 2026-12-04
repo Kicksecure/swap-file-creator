@@ -36,13 +36,13 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: checkout swap-file-creator
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           path: swap-file-creator
           persist-credentials: false
 
       - name: checkout dist-ai (e2e suite)
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: org-ai-assisted/dist-ai
           ref: ai
@@ -50,7 +50,7 @@ jobs:
           persist-credentials: false
 
       - name: checkout helper-scripts
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: Kicksecure/helper-scripts
           ref: master
